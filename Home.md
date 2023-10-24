@@ -1,5 +1,3 @@
-# Welcome to the card-management wiki!
-
 # Card Management Project Wiki
 
 Welcome to the Card Management project wiki! This project aims to provide a robust and scalable solution for managing cards in various applications.
@@ -70,5 +68,5 @@ Explain how to run the automated tests for this system.
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Contact
-
-Provide contact information for the maintainers and contributors.
+[Adam](https://github.com/adam-niltoone)
+[Daren Leong](https://github.com/daren-niltoone)
