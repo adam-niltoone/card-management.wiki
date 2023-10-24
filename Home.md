@@ -2,7 +2,9 @@
 
 Welcome to the Card Management project wiki! This project aims to provide a robust and scalable solution for managing cards in various applications.
 
-## Table of Contentshttps://github.com/adam-niltoone/card-management/wiki/_new
+## Table of Contents
+
+https://github.com/adam-niltoone/card-management/wiki/_new
 
 - [Getting Started](#getting-started)
 - [Usage](#usage)
