@@ -42,7 +42,7 @@ These instructions will get you a copy of the project up and running on your loc
 
 4. Start the development server:
     ```bash
-    npm run dev
+    npm start
     ```
 
 ## Usage
